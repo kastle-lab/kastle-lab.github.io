@@ -1,81 +1,75 @@
 ## People
 
 ### Faculty
-* [Cogan Shimizu](https://coganshimizu.com) <br /> Director <br />
-[Curriculum Vitae (CV)](./assets/cv/shimizu-cv.pdf)
+* [Cogan Shimizu](https://coganshimizu.com) <br /> Founder, Co-Director
+* [Abhilekha Dalal](https://abhilekha-dalal.github.io/) <br /> Co-Director
 
 ### Graduate Students
-* Prabhat Adhikari <br />
-M.S.
 * Shreyas Casturi <br />
-M.S.
-* [Antrea Christou](https://github.com/antreac) <br />
-M.S. (completed), Ph.D.
-* Krischal Dhungel <br />
-M.S.
-* [Alexis Ellis](https://github.com/AlexisEllis1997) <br />
-Ph.D. (DAGSI Fellow)  <br />
-* [Elham Ghiasi](https://github.com/Elhamghiasi)<br />
-M.S.
-* Abhishek Teja Goli <br />
-M.DS.
-* [Chris Davis Jaldi](https://github.com/chrisdavisj) <br />
-M.S. (completed), Ph.D.
-* [Michael McCain](https://github.com/Mechree) <br />
-DHT (completed), M.S.
-* Jinho Nam <br />
-M.S.
-* [Anmol Saini](https://github.com/L30N1DAS) <br />
-DHT (completed), Ph.D.
-* Spencer Seals <br />
-M.S.
-* [Stacie Severyn](https://github.com/SNS21) <br />
-Ph.D.
-* Susan Shrestha <br />
-M.S. <br />
-* Sumit Sunar <br />
-M.S.
+M.S. <br /> Thesis. <br /> 2025-
 
-#### Scientific Programmer II
-* Krischal Dhungel
-* Sumit Sunar
+* [Antrea Christou](https://github.com/antreac) <br />
+M.S. (completed), Ph.D. <br /> Dissertation. <br /> 2022-
+
+* [Alexis Ellis](https://github.com/AlexisEllis1997) <br />
+Ph.D. (DAGSI Fellow)  <br /> Dissertation. <br /> 2023-
+
+* Kushal Gautam <br />
+M.S. <br /> Thesis <br /> 2026-
+
+* [Chris Davis Jaldi](https://github.com/chrisdavisj) <br />
+M.S. (completed), Ph.D. <br /> Dissertation. <br /> 2024-
+
+* Taiwo John <br /> M.DS. <br /> Capstone. <br /> 2026-
+
+* [Michael McCain](https://github.com/Mechree) <br />
+DHT (completed), M.S. <br /> Thesis <br /> 2024-
+
+* Emily Miller <br />
+DHT (completed), M.S. <br /> Thesis <br /> 2025-
+
+* Jinho Nam <br />
+M.S. <br /> Thesis. <br /> 2025-
+
+* William Rillo <br />
+M.S. <br /> Thesis. <br /> 2026-
+
+* [Anmol Saini](https://github.com/L30N1DAS) <br />
+DHT (completed), M.S. (completed), Ph.D. <br /> Dissertation.
+
+* Spencer Seals <br />
+M.S. <br /> Thesis. <br /> 2025 -
+
+* [Stacie Severyn](https://github.com/SNS21) <br />
+Ph.D. (DAGSI Fellow) <br /> Dissertation. <br /> 2024-
+
 
 ### Undergraduate Students
 #### Departmental Honors Theses
-* David Castro
-* Emily Miller
-* Rose Taylor
-
-#### Scientific Progammer I
-* David Castro
-* Jon Wasky
-
-#### Program/Lab Coordinator Assistant
-* Brianna Jackson
-
-### Externally Affliations & Collaborations
-#### Affiliated External Faculty
-* [Pascal Hitzler](https://pascal-hitzler.de) <br /> [Data Semantics (DaSe) Laboratory](https://daselab.org/) <br /> [Kansas State University](https://k-state.edu)
-* [Hande Küçük McGinty](http://handemcginty.com/) <br /> [KONCORDANT Lab](https://www.koncordantlab.com/)[Kansas State University](https://k-state.edu)
-
-#### Affiliated External Graduate Students
-* Spencer Seals <br /> Ph.D. <br /> Wright State University
-
-#### Affiliated External Undergraduate Students
-* Andrew Eells <br /> [Data Semantics Laboratory](https://daselab.org/) <br /> [Kansas State University](https://k-state.edu)
+* David Castro <br />
+Scientific Programmer I, DHT
+* Brianna Jackson <br />
+Program/Lab Coordinator Assistant
+* Seniya Senanayake <br />
+Scientific Programmer I
 
 ### Past Students & Alumni
+* Prabhat Adhikari <br /> M.S. <br /> Thesis: _Fixed Point Analysis for Neuro-Symbolic Alignment between Knowledge Graphs and NLP Embeddings_. <br /> 2025-2026.
+* Siva Chodisetti <br /> M.DS. <br /> Capstone: _Explaining Adversarial Attacks on CNNs_. <br /> 2026.
 * [Jon Cole](https://github.com/JonIsPatented) <br /> Undergraduate Scientific Programmer <br /> 2023.
 * [Ryann Crockett](https://github.com/ryryannc) <br /> Louis Stokes Alliance for Minority Participation (LSAMP) Scholar <br /> 2023.
-* [Brandon Dave](https://github.com/threefinbdd) <br /> M.S. <br /> Thesis: _Understanding Impact of Graph Structure on Knowledge Graph Embedding_ <br /> 2023-2024.
-* [Divine Eziolise](https://github.com/Oluoma-Eziolise) <br />
-Louis Stokes Alliance for Minority Participation (LSAMP) Scholar <br />
-Departmental Honors Thesis <br />
-2023-2025.
-* [Rakesh Kandula](https://github.com/Rakesh-Sri) <br /> M.S. <br /> Thesis: _Integrating Knowledge Graphs with Large Language Models for Natural Language Querying_ <br /> 2023-2024.
+* [Brandon Dave](https://github.com/threefinbdd) <br /> M.S. <br /> Thesis: _Understanding Impact of Graph Structure on Knowledge Graph Embedding_. <br /> 2023-2024.
+* Krischal Dhungel <br /> M.S. <br /> Thesis: _GRAIL: Graph Reconstruction and Alignment for Integrity and Validation_ .<br /> 2025-2026.
+* [Divine Eziolise](https://github.com/Oluoma-Eziolise) <br /> Louis Stokes Alliance for Minority Participation (LSAMP) Scholar <br />
+Departmental Honors Thesis <br /> 2023-2025.
+* [Elham Ghiasi](https://github.com/Elhamghiasi) <br /> M.S. <br /> Thesis: _Assessing Prompt Engineering Strategies for Natural Language to SPARQL Query Generation over Knowledge Graphs_. <br /> 2024-2026.
+* Abhishek Teja Goli <br /> M.DS. <br /> Capstone: _RAIDER-GPT: AN ORGANIZATION-SPECIFIC CHATBOT_. <br /> 2025-2026.
+* [Rakesh Kandula](https://github.com/Rakesh-Sri) <br /> M.S. <br /> Thesis: _Integrating Knowledge Graphs with Large Language Models for Natural Language Querying_. <br /> 2023-2024.
 * [Andon LaFreniere](https://github.com/Andon-LaFreniere) <br /> Secondary School Researcher <br /> 2023.
 * [Evan Music](https://github.com/EvanMusic14) <br /> Undergraduate Scientific Programmer <br /> 2023-2024.
 * [Joshua Quaintance](https://github.com/JoshQuaintance) <br /> Undergraduate Scientific Programmer <br /> 2023.
+* Susan Shrestha <br /> M.S. <br /> Thesis: _Context-Aware Schema Pruning: Enhancing Query Precision in LLM-Driven SPARQL Generation_. <br /> 2025-2026.
+* Sumit Sunar <br /> M.S. <br /> Thesis: _CLARK: Controlled Language for Representing Knowledge_. <br /> 2025-2026.
 * [Dennis Young](https://github.com/dyoung1023) <br /> Louis Stokes Alliance for Minority Participation (LSAMP) Scholar <br /> 2024.
 
 #### Past Independent Studies
@@ -91,10 +85,3 @@ Topic: Improving  OPLa Annotations in CoModIDE
 Topic: Improving Schema Diagram Visualization in CoModIDE
 * Kai Maruyama <br />
 Topic: Fixed-point Analysis Across Latent Spaces
-
-#### Past Affiliations via Committee
-* Nourhan Abouzahra <br /> Ph.D. <br /> Air Force Institute of Technology <br /> 2024
-* Ben Holmes <br /> Ph.D. <br /> Wright State University <br /> 2025
-* Christopher Mennart <br /> Ph.D. <br /> Wright State University <br /> 2024
-* Rafael Patronilo <br /> M.S. <br /> 2025
-* Nermeen Saleh <br /> M.S. <br /> Wright State University <br /> 2025
